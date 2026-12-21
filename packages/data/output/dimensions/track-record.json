@@ -11,7 +11,7 @@
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:22:16.472Z"
+          "fetchedAt": "2026-12-21T14:06:39.067Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"
@@ -32,7 +32,7 @@
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:22:29.279Z"
+          "fetchedAt": "2026-12-21T14:06:51.677Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"
@@ -53,7 +53,7 @@
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:22:41.900Z"
+          "fetchedAt": "2026-12-21T14:07:04.089Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"
@@ -74,7 +74,7 @@
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:22:54.701Z"
+          "fetchedAt": "2026-12-21T14:07:16.532Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"
@@ -95,7 +95,7 @@
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:23:07.569Z"
+          "fetchedAt": "2026-12-21T14:07:29.009Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"
@@ -116,7 +116,7 @@
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:23:20.173Z"
+          "fetchedAt": "2026-12-21T14:07:41.434Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"
@@ -131,45 +131,20 @@
     "party": "PSOL",
     "facts": [
       {
-        "id": "camara-proposicoes-total-220639",
-        "label": "Proposições legislativas apresentadas",
-        "value": 10,
-        "context": "como autor(a) principal",
-        "source": {
-          "name": "Câmara dos Deputados",
-          "url": "https://dadosabertos.camara.leg.br/api/v2/deputados/220639",
-          "fetchedAt": "2026-12-15T00:25:13.099Z"
-        },
-        "dimension": "historico",
-        "category": "Produção Legislativa"
-      },
-      {
-        "id": "camara-escolaridade-220639",
-        "label": "Escolaridade",
-        "value": "Mestrado",
-        "source": {
-          "name": "Câmara dos Deputados",
-          "url": "https://dadosabertos.camara.leg.br/api/v2/deputados/220639",
-          "fetchedAt": "2026-12-15T00:25:13.099Z"
-        },
-        "dimension": "historico",
-        "category": "Informações Pessoais"
-      },
-      {
         "id": "role-guilherme-boulos",
         "label": "Cargo/função atual",
         "value": "Deputado Federal (2023–)",
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:25:26.480Z"
+          "fetchedAt": "2026-12-21T14:08:28.343Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"
       }
     ],
     "votingSummaries": [],
-    "proposalCount": 10
+    "proposalCount": 0
   },
   {
     "slug": "fernando-haddad",
@@ -183,7 +158,7 @@
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:25:42.359Z"
+          "fetchedAt": "2026-12-21T14:08:40.782Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"
@@ -204,7 +179,7 @@
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:25:58.359Z"
+          "fetchedAt": "2026-12-21T14:08:53.195Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"
@@ -225,7 +200,7 @@
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:26:11.011Z"
+          "fetchedAt": "2026-12-21T14:09:05.650Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"
@@ -246,7 +221,7 @@
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:26:23.944Z"
+          "fetchedAt": "2026-12-21T14:09:18.128Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"
@@ -267,7 +242,7 @@
         "source": {
           "name": "Transparência (curadoria)",
           "url": "https://atvinicius.github.io/transparencia/metodologia",
-          "fetchedAt": "2026-12-15T00:26:36.741Z"
+          "fetchedAt": "2026-12-21T14:09:30.783Z"
         },
         "dimension": "historico",
         "category": "Informações Gerais"

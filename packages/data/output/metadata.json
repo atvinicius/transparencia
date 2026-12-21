@@ -1,29 +1,29 @@
 {
-  "lastRun": "2026-12-15T00:26:36.745Z",
+  "lastRun": "2026-12-21T14:09:30.785Z",
   "sources": [
     {
       "name": "Câmara dos Deputados",
-      "status": "success",
-      "recordCount": 1,
-      "lastFetched": "2026-12-15T00:26:36.742Z"
+      "status": "partial",
+      "recordCount": 0,
+      "lastFetched": "2026-12-21T14:09:30.783Z"
     },
     {
       "name": "Senado Federal",
       "status": "partial",
       "recordCount": 0,
-      "lastFetched": "2026-12-15T00:26:36.742Z"
+      "lastFetched": "2026-12-21T14:09:30.783Z"
     },
     {
       "name": "TSE — Dados Abertos",
       "status": "partial",
       "recordCount": 0,
-      "lastFetched": "2026-12-15T00:26:36.742Z"
+      "lastFetched": "2026-12-21T14:09:30.783Z"
     },
     {
       "name": "DivulgaCandContas",
       "status": "partial",
       "recordCount": 0,
-      "lastFetched": "2026-12-15T00:26:36.742Z"
+      "lastFetched": "2026-12-21T14:09:30.783Z"
     }
   ],
   "candidateCount": 12
